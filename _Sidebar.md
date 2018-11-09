@@ -1,4 +1,4 @@
-## [开始](https://github.com/kabulore/rollup-demo/wiki/start)
+## [开始](https://github.com/kabulore/rollup-demo/wiki/开始)
 
 ## Migration Guide
 
