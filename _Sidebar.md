@@ -1,6 +1,6 @@
 ## 开始
 
-* [安装](https://github.com/onevcat/Kingfisher/wiki/Getting-Started-with-Kingfisher)
+* 安装
 * [启动](http://onevcat.github.io/Kingfisher/)
 
 ## Migration Guide
