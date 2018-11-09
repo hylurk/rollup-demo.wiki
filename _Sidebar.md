@@ -1,7 +1,4 @@
-## 开始
-
-* 安装
-* [启动](http://onevcat.github.io/Kingfisher/)
+## [开始](https://github.com/kabulore/rollup-demo/wiki/start)
 
 ## Migration Guide
 
